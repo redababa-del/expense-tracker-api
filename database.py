@@ -16,7 +16,6 @@ def get_connection():
 
 
 
-
 # Initializing the database
 def init_db():
     conn = get_connection()
@@ -222,7 +221,6 @@ def get_user_by_email(email):
     cursor.close()
     conn.close()
     return user
-
 
 
 
