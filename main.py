@@ -15,6 +15,7 @@ from fastapi.security import HTTPBearer
 from auth import hash_password, verify_password, create_access_token, verify_token
 
 
+
 # FastAPI application
 app = FastAPI()
 oauth2_scheme = HTTPBearer()

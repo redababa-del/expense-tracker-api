@@ -4,6 +4,7 @@ from jose import jwt
 
 from datetime import datetime, timedelta
 
+
 # Password Security
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 
