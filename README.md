@@ -1,6 +1,6 @@
 # Expense Tracker API
 
-A REST API for managing expenses across multiple users: adding, viewing, updating, and deleting expenses, plus aggregated stats by category and by month.
+A REST API for managing expenses across multiple users : adding, viewing, updating, and deleting expenses, plus aggregated stats by category and by month.
 
 Each user can only access and manage their own expenses, protected by JWT authentication.
 
