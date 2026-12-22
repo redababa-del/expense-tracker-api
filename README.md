@@ -18,7 +18,6 @@ DB_USER=postgres
 DB_PASSWORD=your_password
 ```
 
-⚠️ This file should never be pushed to GitHub (it's already excluded via `.gitignore`).
 
 ## Installation
 
